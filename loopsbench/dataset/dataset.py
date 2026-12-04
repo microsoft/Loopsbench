@@ -134,7 +134,7 @@ class Dataset:
             return {
                 p.name
                 for p in self._path.iterdir()
-                if p.is_dir() and not p.name.startswith("_")
+                if p.is_dir() and not p.name.startswith((".", "_"))
             }
 
         included: set[str] = set()
